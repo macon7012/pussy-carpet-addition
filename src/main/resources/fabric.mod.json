@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "pussy-carpet-addition",
+  "version": "${version}",
+  "name": "pussy-carpet-addition",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "unlicense",
+  "icon": "assets/pussy-carpet-addition/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "org.pussy.fabric.carpet.pussyCarpetAddition.client.PussyCarpetAdditionDataGenerator"
+    ],
+    "client": [
+      "org.pussy.fabric.carpet.pussyCarpetAddition.client.PussyCarpetAdditionClient"
+    ],
+    "main": [
+      "org.pussy.fabric.carpet.pussyCarpetAddition.PussyCarpetAddition"
+    ]
+  },
+  "mixins": [
+    "pussy-carpet-addition.mixins.json",
+    {
+      "config": "pussy-carpet-addition.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
